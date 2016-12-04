@@ -1,3 +1,3 @@
-# tcframe Developer's Guide
+This wiki is intended for **tcframe** developers only. The documentation for end users is available here: http://docs.tcframe.org/en/latest/.
 
-_This wiki is intended for **tcframe** developers only. The documentation for end users is available here: http://docs.tcframe.org/en/latest/_.
+- [Local setup](https://github.com/tcframe/tcframe/wiki/Local-setup)
