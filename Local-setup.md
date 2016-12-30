@@ -7,5 +7,5 @@ This page will help you set up your local environment for **tcframe** developmen
 1. Open **Preferences** -> **Build, Execution, Deployment** -> **CMake**, then pass the following variables:
    - Name: `CXX`
    - Value: `g++`
-1. To verify your setup, run the unit tests via **Run** -> **Run...** -> **tests**. Verify that all tests passed.
+1. To verify your setup, run the unit tests via **Run** -> **Run...** -> **test_unit**. Verify that all tests passed.
 1. You're all set!
